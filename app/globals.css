@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  /* Candy Pop Color Palette */
+  --color-candy-purple: #9333ea;
+  --color-candy-teal: #06b6d4;
+  --color-candy-pink: #ec4899;
+  --color-candy-yellow: #fbbf24;
+
+  /* Font Family Variables */
+  --font-family-fredoka: var(--font-fredoka);
+  --font-family-nunito: var(--font-nunito);
+  --font-family-patrick-hand: var(--font-patrick-hand);
+  
+  /* Custom Font Utilities */
+  --font-fredoka: fredoka, var(--font-fredoka);
+  --font-nunito: nunito, var(--font-nunito);
+  --font-patrick-hand: patrick-hand, var(--font-patrick-hand);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-nunito), sans-serif;
+}
+
+/* Custom Selection Color */
+::selection {
+  background-color: var(--color-candy-pink);
+  color: white;
+}
+
+::-moz-selection {
+  background-color: var(--color-candy-pink);
+  color: white;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: linear-gradient(180deg, #f3e8ff 0%, #ccfbf1 100%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #9333ea 0%, #06b6d4 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #7c3aed 0%, #0891b2 100%);
+}
+
+/* Firefox Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #9333ea #f3e8ff;
+}
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* 3D Perspective Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
